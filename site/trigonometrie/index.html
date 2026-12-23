@@ -13,14 +13,30 @@
 <header><a class="brand" href="#essentiel">trigonométrie<span>cos</span></a><span>LE LABO DE SANAA</span><button id="reset" type="button">↺ Réinitialiser</button></header>
 <div id="sitenav" data-current="trigonometrie"></div>
 <div class="navwrap"><strong id="sticky-formula">cos² x + sin² x = 1</strong>
-<nav aria-label="Chapitres"><a href="#essentiel">Essentiel</a><a href="#ateliers">Ateliers</a><a href="#exercices">Exercices</a></nav></div>
+<nav aria-label="Chapitres"><a href="#decouvrir">Découvrir</a><a href="#essentiel">Essentiel</a><a href="#ateliers">Ateliers</a><a href="#exercices">Exercices</a></nav></div>
 <main>
 <section class="hero"><div><p class="eyebrow">PREMIÈRE SPÉCIALITÉ · TRIGONOMÉTRIE</p>
 <h1>Un point qui tourne, <em>deux courbes qui naissent.</em></h1>
 <p>Tu vas lire cos et sin directement sur le cercle, retrouver les valeurs remarquables sans les apprendre par cœur, et résoudre les équations en les voyant.</p></div>
-<div class="hero-note"><span>TON PARCOURS</span><b>Radian → cercle → symétries → courbes → équations</b><p>Chaque idée a son atelier : tourne le point, regarde, puis retiens.</p></div></section>
+<div class="hero-note"><span>TON PARCOURS</span><b>Découvrir → cercle → symétries → courbes → équations</b><p>Chaque idée a son atelier : tourne le point, regarde, puis retiens.</p></div></section>
 
-<section id="essentiel"><div class="section-heading"><span>01 / L'ESSENTIEL</span><h2>Six idées à posséder.</h2></div>
+<section id="decouvrir"><div class="section-heading"><span>01 / DÉCOUVRIR</span><h2>Pourquoi cos et sin existent.</h2></div>
+<p>Tu connais une direction et une longueur. De combien avances-tu, de combien montes-tu ? Cos et sin répondent à cette seule question. Suis les cinq étapes dans l'ordre : manipule d'abord, la règle vient après.</p>
+<div id="intro1"></div>
+<p class="key">Ces deux rapports ont un nom. <b>Cosinus</b> : avancée / longueur, soit adjacent / hypoténuse. <b>Sinus</b> : montée / longueur, soit opposé / hypoténuse.</p>
+<div id="intro2"></div>
+<p class="key">Doubler l'angle ne double pas la hauteur. Il faut donc une <b>fonction</b> nouvelle, et c'est elle que calcule la touche sin.</p>
+<div id="intro3"></div>
+<p class="key">Avec une longueur 1, le point a pour coordonnées <b>(cos ; sin)</b>. Avec une longueur R, c'est <b>(R cos ; R sin)</b>. Et rien n'oblige à s'arrêter à 90°.</p>
+<div id="intro4"></div>
+<p class="key">Un angle de <b>x radians</b> est celui qu'ouvre un arc de longueur x sur le cercle de rayon 1. Un tour complet mesure 2π.</p>
+<div id="intro5"></div>
+<p class="key">Cos et sin transforment une direction en deux nombres. Ces nombres s'additionnent simplement, une direction non.</p>
+<h3>As-tu compris l'idée ?</h3>
+<div id="intro-quiz"></div>
+</section>
+
+<section id="essentiel"><div class="section-heading"><span>02 / L'ESSENTIEL</span><h2>Six idées à posséder.</h2></div>
 <details class="course" open><summary>▤ 1. Le radian et le cercle trigonométrique<span>+</span></summary><div>
 <p class="formula">π rad = 180° &nbsp;&nbsp; α° = α × π/180 rad</p>
 <p>Le <b>cercle trigonométrique</b> est le cercle de centre O et de rayon 1, orienté dans le sens direct (inverse des aiguilles d'une montre). Un angle de x radians correspond à un arc de longueur x sur ce cercle : c'est pour cela que le radian est l'unité naturelle. Le point image M de x a pour coordonnées <b>(cos x ; sin x)</b>.</p>
@@ -51,14 +67,14 @@
 <p><b>Pour aller plus loin.</b> cos′ = −sin et sin′ = cos, donc (cos(ax + b))′ = −a·sin(ax + b) et (sin(ax + b))′ = a·cos(ax + b).</p></div></details>
 </section>
 
-<section id="ateliers"><div class="section-heading"><span>02 / MANIPULER</span><h2>Cinq ateliers.</h2></div>
+<section id="ateliers"><div class="section-heading"><span>03 / MANIPULER</span><h2>Cinq ateliers.</h2></div>
 <div id="lab1"></div><div id="lab2"></div><div id="lab3"></div><div id="lab4"></div><div id="lab5"></div></section>
 
-<section id="exercices"><div class="section-heading"><span>03 / S'ENTRAÎNER</span><h2>Quatorze exercices corrigés.</h2></div>
+<section id="exercices"><div class="section-heading"><span>04 / S'ENTRAÎNER</span><h2>Quatorze exercices corrigés.</h2></div>
 <p>Niveau ★ : réflexe. ★★ : application directe. ★★★ : raisonnement.</p>
 <div id="exos"></div>
 <details class="panel"><summary>Ma checklist de révision <span>+</span></summary><div id="checklist" class="panel-body"></div></details></section>
 <footer><b>Fait pour Sanaa, avec confiance en sa réussite.</b><p>Trigonométrie · Première générale, spécialité mathématiques. Les ateliers illustrent, ils ne remplacent pas une démonstration.</p></footer>
 </main>
-<script src="../assets/fx.js"></script><script src="../assets/mini.js"></script><script src="content.js"></script><script src="app.js"></script><script src="/assets/nav.js"></script><script src="/assets/pwa.js"></script>
+<script src="../assets/fx.js"></script><script src="../assets/mini.js"></script><script src="intro.js"></script><script src="content.js"></script><script src="app.js"></script><script src="/assets/nav.js"></script><script src="/assets/pwa.js"></script>
 </body></html>

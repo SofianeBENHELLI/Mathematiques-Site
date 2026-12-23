@@ -1,5 +1,5 @@
 /* Service worker généré par scripts/build-pwa.mjs : ne pas modifier sw.js à la main. */
-const VERSION = "b3f9776b9711";
+const VERSION = "b05f4fb8687f";
 const CACHE = "maths-sanaa-" + VERSION;
 const ASSETS = [
  "/",
@@ -74,6 +74,7 @@ const ASSETS = [
  "/trigonometrie/",
  "/trigonometrie/app.js",
  "/trigonometrie/content.js",
+ "/trigonometrie/intro.js",
  "/variables-aleatoires/",
  "/variables-aleatoires/app.js",
  "/variables-aleatoires/content.js"

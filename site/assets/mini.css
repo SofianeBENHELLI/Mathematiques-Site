@@ -56,3 +56,8 @@ header{height:52px!important;padding:0 14px!important}
 .eyebrow{font-size:11px!important}
 .section-heading{margin-top:22px!important}
 }
+/* Partie « Découvrir » : défis et petits tableaux dans le panneau latéral */
+.defi{border:1.5px dashed #c9b6e6;background:#fbf8ff;border-radius:10px;padding:12px 14px;font-size:14px;line-height:1.55}.defi>b{color:#68459d}.defi p{margin:4px 0 0}.defi-ok:empty{display:none}
+.defi.ok{border:1.5px solid #9fd3b5;background:#e8f6ee}.defi.ok>b,.defi-ok{color:#17663b}.defi-ok{font-weight:600}
+.mini-t{width:100%;min-width:0;margin:0 0 8px;font-size:13px;border-collapse:collapse}.mini-t th,.mini-t td{padding:5px 6px;text-align:right;background:none;position:static;border-bottom:1px solid #dfe6fb}.mini-t th[scope=row]{text-align:left;font-weight:600}.mini-t .hl th,.mini-t .hl td{background:#e7edff}
+.lock{display:flex;gap:8px;align-items:center;font-size:14px;font-weight:600;min-height:32px}.lock input{width:20px;height:20px;margin:0}
